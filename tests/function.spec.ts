@@ -19,3 +19,13 @@ function greet(name: string, role: string = "Guest"): void {
   greet("lụa");
  greet("vũ thị" , "admin");
 });
+
+// function in ra s
+test('check function in ra s', async ({  }) => {
+async function delayPrint(msg: string, time: number): Promise<void> {
+  await new Promise((resolve) => setTimeout(resolve, time));
+  console.log(msg);
+}
+await delayPrint("Hello sau 5 giây!", 5000);
+} );
+
